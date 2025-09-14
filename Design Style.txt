@@ -1,0 +1,9 @@
+The main inspiration for the new website should be this; however it will have to incorporate more advanced features 
+
+https://www.figma.com/board/W89VMEyBoRdhy1zSY8YNOr/Diagram---Plastic-Minds-%F0%9F%9A%80?node-id=3726-7869&t=ODYHRzo4z2llXIGh-1
+
+Play with the gradient fbbfaf -> ee846b (it's original)
+
+Use https://www.reactbits.dev/ to get a collection of cooler components, animated, all sorts of interesting applications to bring the website to life.
+
+All the while keeping to the basic guidelines and making sure that the design guidlines follow the basic figma file and the most modern design heurestics. 
